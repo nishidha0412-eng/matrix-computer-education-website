@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Isometra&family=Ribeye&display=swap" rel="stylesheet">
+   
+
+    <title>Matrix Website</title>
+
+    <style>
+      
+
+        body {
+            background-color: snow;
+        }
+
+        h1 {
+            font-family: "Isometra", serif;
+           font-weight: 400;
+           font-style: normal;
+            background-color: rgb(241, 238, 194);
+            color: lightcoral;
+            text-align: center;
+            outline: 4px solid rgb(116, 76, 76);
+            clear: left;
+        }
+
+        h3 {
+            color: cornflowerblue;
+            background-color: rgb(215, 240, 215);
+            clear: left;
+            outline: 4px solid rgb(138, 194, 138);
+        }
+
+        thead {
+            color: darkblue;
+            background-color: rgb(164, 221, 247);
+        }
+
+        tbody {
+            color: cadetblue;
+            background-color: lightgoldenrodyellow;
+        }
+
+        #form {
+            border-style: dotted;
+            border-width: 4px;
+            border-color: rgb(25, 105, 105);
+            width: 160px;
+        }
+
+        .img {
+            height: 301px;
+            width: 301px;
+            float: left;
+            margin: 5px auto;
+            border-style: groove;
+            border-width: 4px;
+            border-color: black;
+           
+            border-top-style: groove;
+            border-top-color: cadetblue;
+            border-top-width: 4px;
+
+            border-bottom-style: groove;
+            border-bottom-color: cadetblue;
+            border-bottom-width: 4px;
+
+            border-right-style: groove;
+            border-right-color: cadetblue;
+            border-right-width: 4px;
+
+            border-left-style: groove;
+            border-left-color: cadetblue;
+            border-left-width: 4px;
+
+            border-top-left-radius: 0px;
+            border-top-right-radius: 0px;
+            border-bottom-left-radius: 0px;
+            border-bottom-right-radius: 0px;
+        }
+
+        hr {
+            clear: left;
+        }
+
+        .navbar {
+            background-color: rgba(252, 245, 216, 0.945);
+            outline: 3px solid rgb(245, 219, 133);
+            border-radius: 10px;
+        }
+
+        .navbar ul {
+            overflow: auto;
+        }
+
+        .navbar li {
+            float: left;
+            list-style: circle;
+            margin: 13px;
+        }
+
+        .navbar li a {
+            padding: 4px;
+            text-decoration: none;
+            color: coral;
+        }
+
+        .navbar li a:hover {
+            color: crimson;
+            text-decoration: underline;
+        }
+
+        .search {
+            float: right;
+            color: crimson;
+            padding: 12px 75px;
+            margin-right: 190px;
+        }
+
+        .navbar input {
+            border: 2px double palegoldenrod;
+            border-radius: 40px;
+            padding: 4px 10px;
+            width: 130px;
+        }
+
+        /* iframe section */
+.form-preview {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    width: 200px;
+    text-align: center;
+    z-index: 1000;
+}
+
+.form-preview iframe {
+    display: block;
+    width: 200px;
+    height: 150px;
+    border: 1px solid black;
+}
+
+.form-preview a {
+    display: block;
+    margin-top: 5px;
+    color: coral;
+    text-decoration: none;
+}
+
+.form-preview a:hover {
+    color: crimson;
+    text-decoration: underline;
+}
+#html{
+    background-color:lavenderblush;
+    
+}
+#css{
+    background-color: aliceblue;
+}
+#js{
+    background-color: azure;
+}
+#python{
+    background-color:ivory;
+}
+ a:active{
+            background-color:lightcoral;
+            color: white;
+ }
+    </style>
+</head>
+
+<body>
+
+    <h1>
+        <b>Welcome To Matrix</b>
+        <img src="computer.png" alt="">
+    </h1>
+
+    <br>
+    <br>
+
+    <!-- IFRAME + LINK -->
+    <div class="form-preview">
+
+        <iframe
+            name="form"
+            title="Forms Page">
+        </iframe>
+
+        <a href="forms.html" target="form">
+            Click Here
+        </a>
+
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <nav class="navbar">
+
+            <ul>
+
+                <li>
+                    <a href="Main.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="ContactUs.html">Contact Us</a>
+                </li>
+
+                <li>
+                    <a href="REVIEW.html">Reviews</a>
+                </li>
+
+                <li>
+                    <a href="AboutUs.html">About Us</a>
+                </li>
+
+                <div class="search">
+                    <input
+                        type="text"
+                        name="search"
+                        id="search"
+                        placeholder="Enter the search">
+                </div>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- POPULAR COURSES -->
+
+    <h3>
+        <i>
+            <u>Popular Courses</u>
+        </i>
+    </h3>
+
+
+    <div class="img">
+        <img
+            src="Html.png" alt="HTML Course" height="300"  width="300">
+    </div>
+
+
+    <div class="img">
+        <img
+            src="css.png" alt="CSS Course" height="300"  width="300">
+    </div>
+
+
+    <div class="img">
+        <img
+            src="jS.png"  alt="JavaScript Course"  height="300"  width="300">
+    </div>
+ <div class="img">
+        <img
+            src="python.png"  alt="Python Course"  height="300"  width="300">
+    </div>
+
+    <!-- COURSE INFORMATION -->
+
+    <h3 class="cf">
+        <i>
+            <u>Course Information</u>
+        </i>
+    </h3>
+
+
+    <table border="5">
+
+        <thead>
+
+            <tr>
+                <th>Courses</th>
+                <th>Prices</th>
+            </tr>
+
+        </thead>
+
+
+        <tbody>
+
+            <tr>
+                <td>HTML</td>
+                <td>6500</td>
+            </tr>
+
+            <tr>
+                <td>CSS</td>
+                <td>8000</td>
+            </tr>
+
+            <tr>
+                <td>JavaScript</td>
+                <td>9000</td>
+            </tr>
+  <tr>
+                <td>Python</td>
+                <td>10000</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+
+    <br>
+    <br>
+
+
+    <!-- USER DETAILS -->
+
+    <h3>
+        <i> <u>Batch Timmings</u></i> </h3>
+    <br>
+<table border="5px">
+    <thead>
+        <tr>
+            <th>Courses</th>
+            <th>Timmings</th>
+        </tr>
+    </thead>
+    <tbody>
+       <tr>
+        <td rowspan="3" id="html">HTML</td>
+        <td>11am - 12</td>
+       </tr> 
+       <tr>
+        <td>3pm - 4pm</td>
+       </tr>
+        <tr>
+        <td>5pm - 6pm </td>
+        </tr>
+        <tr>
+        <td rowspan="3" id="css">CSS</td>
+        <td>10am - 11am</td>
+       </tr> 
+       <tr>
+        <td>2pm - 3pm</td>
+       </tr>
+        <tr>
+        <td>7pm - 8pm </td>
+        </tr>
+        <td rowspan="3" id="js">JavaScript</td>
+        <td>1pm - 2pm</td>
+       </tr> 
+       <tr>
+        <td>9am - 10am</td>
+       </tr>
+        <tr>
+        <td>6pm - 7pm </td>
+        </tr>
+        <td rowspan="3" id="python">Python</td>
+        <td>12noon - 1pm</td>
+       </tr> 
+       <tr>
+        <td>4pm - 5pm</td>
+       </tr>
+        <tr>
+        <td>8pm - 9pm </td>
+        </tr>
+    </tbody>
+</table>
+    <hr>
+
+</body>
+
+</html>
