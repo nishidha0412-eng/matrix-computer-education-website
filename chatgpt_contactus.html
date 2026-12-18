@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Matrix Computer Education</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f7fb;
+            color: #172d49;
+        }
+
+        /* HEADER AND NAVBAR */
+
+        header {
+            background-color: #142b48;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #e9c879;
+        }
+
+        .navbar ul {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #e9c879;
+        }
+
+        /* CONTACT US HEADING */
+
+        .hero {
+            background-color: #142b48;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .hero h1 {
+            color: #e9c879;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        /* SECTION HEADINGS */
+
+        h3 {
+            color: #142b48;
+            background-color: #e9c879;
+            padding: 13px 18px;
+            margin: 30px 7% 20px;
+            border-radius: 6px;
+        }
+
+        /* CONTACT CARDS */
+
+        .container {
+            width: 86%;
+            max-width: 1000px;
+            margin: 25px auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .div1 {
+            padding: 22px;
+            color: #172d49;
+            background-color: #e4edfa;
+            border: 1px solid #c4d4e9;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .div1:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .div1 b {
+            color: #142b48;
+            font-size: 18px;
+        }
+
+        .div1 a {
+            color: #365d83;
+            text-decoration: none;
+        }
+
+        .div1 a:hover {
+            color: #b18a37;
+            text-decoration: underline;
+        }
+
+        /* INSTITUTE IMAGE */
+
+        .img {
+            display: block;
+            width: 376px;
+            max-width: 90%;
+            height: auto;
+            margin: 35px auto;
+            border: 4px groove cadetblue;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .img:hover {
+            transform: scale(1.03);
+        }
+
+        /* CENTRE ADDRESSES */
+
+        .centers {
+            width: 86%;
+            max-width: 900px;
+            margin: 20px auto 40px;
+            padding-left: 30px;
+            color: #172d49;
+            line-height: 1.8;
+        }
+
+        .centers li {
+            background-color: #e4edfa;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #e9c879;
+            border-radius: 6px;
+        }
+
+        address {
+            font-style: normal;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #142b48;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer span {
+            color: #e9c879;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .navbar ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            h3 {
+                margin-left: 5%;
+                margin-right: 5%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            MATRIX<span>.</span>
+        </div>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="Main.html">Home</a></li>
+                <li><a href="ContactUs.html">Contact Us</a></li>
+                <li><a href="REVIEW.html">Reviews</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADING -->
+
+    <section class="hero">
+        <h1>CONTACT US</h1>
+    </section>
+
+    <!-- CONTACT PLATFORMS -->
+
+    <h3><i><u>Platforms To Contact Us:</u></i></h3>
+
+    <div class="container">
+
+        <div class="div1">
+            <b>Instagram</b>
+            <br><br>
+            <a href="https://www.instagram.com/" target="_blank">
+                Matrix_Computer_Classes
+            </a>
+        </div>
+
+        <div class="div1">
+            <b>WhatsApp</b>
+            <br><br>
+            <a href="https://wa.me/915654036539" target="_blank">
+                +91 5654036539
+            </a>
+        </div>
+
+        <div class="div1">
+            <b>Facebook</b>
+            <br><br>
+            <a href="https://www.facebook.com/" target="_blank">
+                Matrix_Computer_Classes
+            </a>
+        </div>
+
+        <div class="div1">
+            <b>YouTube</b>
+            <br><br>
+            <a href="https://www.youtube.com/" target="_blank">
+                Matrix_Computer_Classes
+            </a>
+        </div>
+
+    </div>
+
+   
+
+    <!-- CENTRE DETAILS -->
+
+    <h3><i><u>Our Centres</u></i></h3>
+
+    <ol class="centers">
+
+        <li>
+            <address>
+                Ground Floor, Sangeeta Nivas, Near Dahisar Station,
+                Opp. BMC Garden, Dahisar (E), Mumbai - 400068.
+            </address>
+        </li>
+
+        <li>
+            <address>
+                2nd Floor, Sangeeta Nivas, Near Dahisar Station,
+                Opp. BMC Garden, Dahisar (E), Mumbai - 400068.
+            </address>
+        </li>
+
+    </ol>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p><b>MATRIX COMPUTER EDUCATION</b></p>
+        <p>Learn. Create. Innovate.</p>
+        <br>
+        <p>© 2026 Matrix. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

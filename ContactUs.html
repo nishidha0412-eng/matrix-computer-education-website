@@ -5,56 +5,86 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us</title>
     <style>
-        body{
-            background-color:snow;
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-   .navbar{
-    background-color: rgba(252, 245, 216, 0.945);
-     outline: 3px solid rgb(245, 219, 133);
-     border-radius: 10px;
-   }
-   .navbar ul{
-    overflow: auto;
-   }
-   .navbar li{
-    float: left;
-    list-style:circle;
-    margin: 13px;
-   }
-   .navbar li a{
-    padding: 4px;
-    text-decoration: none;
-    color: coral;
-   }
-   .navbar li a:hover{
-    color: crimson;
-    text-decoration: underline;
-   }
-.search{
-    float: right;
-    color: crimson;
-    padding: 12px 75px;
-   }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f7fb;
+            color: #172d49;
+        }
+         header {
+            background-color: #142b48;
+            padding: 5px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+           
+        }
+   
+     .logo {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #e9c879;
+        }
+
+ 
+  .navbar ul {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #e9c879;
+        }
+        .hero {
+            background-color: #142b48;
+            text-align: center;
+            padding: 35px 35px;
+        }
+
+        .hero h1 {
+            color: #e9c879;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+  
    .navbar input{
     border: 2px double palegoldenrod;
     border-radius: 40px;
     padding: 4px 15px;
     width: 130px;
    }
-h1{
-    background-color:rgb(252, 252, 200);
-    color: rgb(20, 117, 117);
-    font-family: fantasy;
-    font-weight: 6000;
-    text-align: center;
-    outline: 4px solid burlywood;
-    clear: left;
-    }
+
     h3{
-    color: cornflowerblue;
-    background-color: rgb(215, 240, 215);
+    background-color: #e9c879;
+   color: #172d49;;
     clear: left;
-    outline: 4px solid rgb(138, 194, 138);
+    text-align: center;
+    padding: 35px auto;
 }
 .div1{
     padding:10px ;
@@ -62,45 +92,29 @@ h1{
     margin: 5px;
     color: darkslategray;
     background-color: rgb(204, 226, 255);
-    
-}
-
-.img{
-    display: flex;
-    flex-direction: row;
-    justify-content: center; 
-    width: 376px;
-    height: 201px;
-    margin: 20px auto;
     clear: both;
-    border-style: groove;
-    border-width: 4px;
-    border-color: black;
-    border-top-style: groove;
-    border-top-color: cadetblue;
-    border-top-width: 4px;
-    border-bottom-style: groove;
-    border-bottom-color: cadetblue;
-    border-bottom-width: 4px;
-    border-right-style: groove;
-    border-right-color: cadetblue;
-    border-right-width: 4px;
-    border-left-style: groove;
-    border-left-color: cadetblue;
-    border-left-width: 4px;
+}
+.div2{
+    padding:10px ;
+   
+    margin: 5px;
+    color: darkslategray;
+    background-color: rgb(204, 226, 255);
+    float: right;
+    clear: both;
 }
 address{
     color: darkcyan;
 }
-.div1{
+.div1,.div2{
             width: 50%;
             margin: 5px;
-            display: inline-block;
+            display: grid;
         }
         .container{
             margin: auto;
             display: block;
-            width: 90%;
+            width: 80%;
         }
         a:active{
             background-color:lightcoral;
@@ -109,39 +123,38 @@ address{
     </style>
 </head>
 <body>
-    <h1><b><i><u>Contact Us </u></i></b></h1>
     
-    <br>
-    <br>
   <header>
+      <div class="logo">
+            MATRIX<span>.</span>
+        </div>
     <nav class="navbar">
         <ul>
     <li><a href="Main.html">Home</a></li>
    <li><a href="ContactUs.html">Contact Us</a></li>
    <li><a href="REVIEW.html">Reviews</a></li>
     <li><a href="AboutUs.html">About Us</a><li>
-        <div class="search">
-            <input type="text" name="search" id="search" placeholder="Enter the search">
-        </div>
+
     </ul>
     </nav>
-</header>
+    </header>
+    
+    <section class="hero">
+    <h1>CONTACT US</h1>
+</section>
+
 
     <br>
     <br>
     
-    <h3><I><U>Platforms To Contact Us:</U></I></h3>
+    <h3>Platforms To Contact Us:</h3>
 
        <div class="div1"><b> Instagram</b>- Matrix_Computer_Classes </div>
        <div class="div1"> <b>Whatsapp</b> - +91 5654036539 </div>
-       <div class="div1"> <b>Facebook</b>- Matrix_Computer_Classes </div>
-       <div class=" div1"> <b>YouTube</b> - Matrix_Computer_Classes </div>
+       <div class="div2"> <b>Facebook</b>- Matrix_Computer_Classes </div>
+       <div class=" div2"> <b>YouTube</b> - Matrix_Computer_Classes </div>
     
     <br>
-    <div class="img">
-     <img src="matrix.png" alt="Matrix" height="200" width="375">
-     </div>
-     <br>
     
     <br>
     <h3><i><u>Centers</u></i></h3>

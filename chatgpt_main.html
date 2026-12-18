@@ -1,0 +1,694 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matrix Computer Education</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f7fb;
+            color: #172d49;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #142b48;
+            padding: 15px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #e9c879;
+        }
+
+        /* NAVIGATION BAR */
+
+        .navbar ul {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #e9c879;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            background: linear-gradient(135deg, #142b48, #254d75);
+            color: white;
+            text-align: center;
+            padding: 65px 20px 75px;
+        }
+
+    
+
+        .hero h1 {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #e9c879;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #dce6f1;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background-color: #e9c879;
+            color: #142b48;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            background-color: white;
+            transform: translateY(-3px);
+        }
+
+        /* GENERAL SECTION STYLING */
+
+        .section {
+            padding: 55px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 27px;
+            margin-bottom: 12px;
+            color: #172d49;
+        }
+
+        .section-description {
+            text-align: center;
+            color: #718096;
+            font-size: 14px;
+            margin-bottom: 35px;
+        }
+
+        /* COURSE IMAGE ANIMATION */
+
+        .slider-container {
+            width: 100%;
+            overflow: hidden;
+            padding: 15px 0 25px;
+        }
+
+        .slider {
+            display: flex;
+            width: max-content;
+            animation: myAnimation 25s linear infinite;
+        }
+
+        .slider:hover {
+            animation-play-state: paused;
+        }
+
+        .course-group {
+            display: flex;
+            flex-shrink: 0;
+            gap: 22px;
+            padding-right: 22px;
+        }
+
+        .img {
+            width: 260px;
+            height: 220px;
+            flex-shrink: 0;
+            background-color: white;
+            border: 2px solid #dce3ed;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(20, 43, 72, 0.08);
+            transition: 0.3s;
+        }
+
+        .img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .img:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px rgba(20, 43, 72, 0.18);
+        }
+
+        @keyframes myAnimation {
+
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+
+        }
+
+        /* COURSE INFORMATION CARDS */
+
+        .course-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .course-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e1e7ef;
+            box-shadow: 0 4px 12px rgba(20, 43, 72, 0.05);
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(20, 43, 72, 0.12);
+        }
+
+        .course-card h3 {
+            color: #254d75;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .course-card p {
+            color: #718096;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .price {
+            display: block;
+            color: #b58a32;
+            font-size: 22px;
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        /* BATCH TIMINGS */
+
+        .timing-section {
+            background-color: #eaf0f7;
+        }
+
+        .timing-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .timing-card {
+            background-color: white;
+            padding: 22px;
+            border-radius: 10px;
+            border-left: 5px solid #d5b45f;
+            box-shadow: 0 3px 10px rgba(20, 43, 72, 0.05);
+        }
+
+        .timing-card h3 {
+            color: #254d75;
+            margin-bottom: 12px;
+        }
+
+        .timing-card p {
+            color: #718096;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #142b48;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer h2 {
+            color: #e9c879;
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            color: #dce6f1;
+            font-size: 13px;
+            margin-top: 6px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+            }
+
+            .navbar ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .course-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .timing-cards {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            .course-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 25px;
+            }
+
+            .img {
+                width: 220px;
+                height: 180px;
+            }
+
+        }
+
+        /* ACCESSIBILITY */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            .slider {
+                animation: none;
+            }
+
+            .img,
+            .course-card,
+            .hero-btn {
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header>
+
+        <div class="logo">
+            MATRIX<span>.</span>
+        </div>
+
+        <nav class="navbar">
+
+            <ul>
+
+                <li>
+                    <a href="chatgpt_main.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="ContactUs.html">Contact Us</a>
+                </li>
+
+                <li>
+                    <a href="REVIEW.html">Reviews</a>
+                </li>
+
+                <li>
+                    <a href="AboutUs.html">About Us</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+   <section class="hero">
+        <h1>
+            Welcome To <span>Matrix</span>
+        </h1>
+
+        <p>
+            Explore the world of technology with Matrix Computer Education.
+            Learn programming, develop technical skills and turn your
+            ideas into reality through Matrix computer education.
+        </p>
+
+        <a href="#courses" class="hero-btn">
+            Explore Courses
+        </a>
+
+    </section>
+
+
+    <!-- POPULAR COURSES WITH CONTINUOUS ANIMATION -->
+
+    <section class="section" id="courses">
+
+        <h2 class="section-title">
+            Popular Courses
+        </h2>
+
+        <p class="section-description">
+            Discover the technologies you can learn with Matrix.
+        </p>
+
+        <div class="slider-container">
+
+            <div class="slider">
+
+                <!-- FIRST SET OF IMAGES -->
+
+                <div class="course-group">
+
+                    <div class="img">
+                        <img src="Html.png" alt="HTML Course">
+                    </div>
+
+                    <div class="img">
+                        <img src="css.png" alt="CSS Course">
+                    </div>
+
+                    <div class="img">
+                        <img src="jS.png" alt="JavaScript Course">
+                    </div>
+
+                    <div class="img">
+                        <img src="python.png" alt="Python Course">
+                    </div>
+
+                    <div class="img">
+                        <img src="django.png" alt="Django Course">
+                    </div>
+
+                    <div class="img">
+                        <img src="c++.png" alt="C++ Course">
+                    </div>
+
+                </div>
+
+
+                <!-- SECOND SET FOR SEAMLESS ANIMATION -->
+
+                <div class="course-group" aria-hidden="true">
+
+                    <div class="img">
+                        <img src="Html.png" alt="">
+                    </div>
+
+                    <div class="img">
+                        <img src="css.png" alt="">
+                    </div>
+
+                    <div class="img">
+                        <img src="jS.png" alt="">
+                    </div>
+
+                    <div class="img">
+                        <img src="python.png" alt="">
+                    </div>
+
+                    <div class="img">
+                        <img src="django.png" alt="">
+                    </div>
+
+                    <div class="img">
+                        <img src="c++.png" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COURSE INFORMATION CARDS -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Course Information
+        </h2>
+
+        <p class="section-description">
+            Explore our courses and their respective fees.
+        </p>
+
+        <div class="course-cards">
+
+            <div class="course-card">
+
+                <h3>HTML</h3>
+
+                <p>
+                    Learn the structure and fundamentals of
+                    web development.
+                </p>
+
+                <span class="price">₹6,500</span>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <h3>CSS</h3>
+
+                <p>
+                    Learn website styling, layouts,
+                    colours and responsive design.
+                </p>
+
+                <span class="price">₹8,000</span>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <h3>JavaScript</h3>
+
+                <p>
+                    Learn programming concepts and
+                    interactive website development.
+                </p>
+
+                <span class="price">₹9,000</span>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <h3>Python</h3>
+
+                <p>
+                    Understand programming logic,
+                    syntax and problem-solving.
+                </p>
+
+                <span class="price">₹10,000</span>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <h3>Django</h3>
+
+                <p>
+                    Explore a Python-based framework
+                    for web development.
+                </p>
+
+                <span class="price">9,500</span>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <h3>C++</h3>
+
+                <p>
+                    Learn programming fundamentals
+                    and object-oriented concepts.
+                </p>
+
+                <span class="price">9000</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BATCH TIMINGS -->
+
+    <section class="section timing-section">
+
+        <h2 class="section-title">
+            Batch Timings
+        </h2>
+
+        <p class="section-description">
+            Choose from the available course batches.
+        </p>
+
+        <div class="timing-cards">
+
+            <div class="timing-card">
+
+                <h3>HTML</h3>
+
+                <p>
+                    11 AM - 12 PM<br>
+                    3 PM - 4 PM<br>
+                    5 PM - 6 PM
+                </p>
+
+            </div>
+
+
+            <div class="timing-card">
+
+                <h3>CSS</h3>
+
+                <p>
+                    10 AM - 11 AM<br>
+                    2 PM - 3 PM<br>
+                    7 PM - 8 PM
+                </p>
+
+            </div>
+
+
+            <div class="timing-card">
+
+                <h3>JavaScript</h3>
+
+                <p>
+                    1 PM - 2 PM<br>
+                    9 AM - 10 AM<br>
+                    6 PM - 7 PM
+                </p>
+
+            </div>
+
+
+            <div class="timing-card">
+
+                <h3>Python</h3>
+
+                <p>
+                    12 PM - 1 PM<br>
+                    4 PM - 5 PM<br>
+                    8 PM - 9 PM
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Matrix Computer Education</h2>
+
+        <p>Learn. Create. Innovate.</p>
+
+        <p>
+            © 2026 Matrix Computer Education.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
